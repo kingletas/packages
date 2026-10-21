@@ -38,6 +38,10 @@
         {
             "type": "vcs",
             "url": "https://github.com/kingletas/magento2-module-catalog-batch"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/kingletas/magento2-module-read-split"
         }
     ],
     "require": {
@@ -49,7 +53,8 @@
         "kingletas/module-cache-vary": ">=2.0",
         "kingletas/module-section-policy": ">=2.0",
         "kingletas/module-catalog-index": ">=1.0",
-        "kingletas/module-catalog-batch": ">=1.0"
+        "kingletas/module-catalog-batch": ">=1.0",
+        "kingletas/module-read-split": ">=1.0.1"
     },
     "minimum-stability": "stable",
     "require-dependencies": false,
