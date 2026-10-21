@@ -2,6 +2,10 @@
 
 This repository isn't versioned: every push to `main` is live. Entries are dated, and say what changed for somebody installing the modules.
 
+## 2026-10-21
+
+- The repository serves ten modules: `module-read-split` joins the nine below, from 1.0.1. It has been public since 2026-10-06 and its README says to install it from here, but it had no entry, so that `composer require` could not resolve. 1.0.0 is not offered: it stops a store once `setup:di:compile` has run, and 1.0.1 is its fix.
+
 ## 2026-09-23
 
 - The repository serves nine modules: `module-catalog-index` and `module-catalog-batch` join the seven below, each at 1.0.0. Both had been public since 2026-09-16 with no release, so the `composer require` in their READMEs could not resolve for anybody.
